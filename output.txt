@@ -1,6 +1,1 @@
-Enter your name: Shristi
-What is your favorite animal: cat
-What is your favorite color: black
-What is your favorite number: 4
-Hello Shristi
-Do you want a black cat with 4 legs?
+Wednesday
